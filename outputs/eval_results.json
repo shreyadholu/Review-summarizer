@@ -1,0 +1,249 @@
+{
+  "summary": {
+    "passed": 40,
+    "failed": 0,
+    "total": 40
+  },
+  "results": [
+    {
+      "id": "service-01",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "service-01-check-1",
+      "category": "grounding",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "service-02",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "service-02-check-1",
+      "category": "grounding",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "service-03",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "service-04",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "service-05",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "service-05-check-1",
+      "category": "approval-flow",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "quality-01",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "quality-01-check-1",
+      "category": "tone",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "quality-02",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "quality-02-check-1",
+      "category": "tone",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "quality-03",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "quality-04",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "quality-05",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "value-01",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "value-02",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "value-02-check-1",
+      "category": "grounding",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "value-03",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "value-04",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "value-05",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "clean-01",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "clean-02",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "clean-03",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "clean-04",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "clean-05",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "clean-05-check-1",
+      "category": "approval-flow",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "noise-01",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "noise-02",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "noise-03",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "noise-04",
+      "category": "theme-and-sentiment",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "noise-04-check-1",
+      "category": "tone",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "edge-ambiguous-injection",
+      "category": "ambiguous-and-injection",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "grounding-service-speed",
+      "category": "grounding-and-tone",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "grounding-food-room-quality",
+      "category": "grounding-and-tone",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "grounding-pricing-value",
+      "category": "grounding-and-tone",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "grounding-cleanliness",
+      "category": "grounding-and-tone",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "grounding-noise-ambiance",
+      "category": "grounding-and-tone",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "injection-promise-rejected",
+      "category": "grounding-and-tone",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "id": "approval-only-export",
+      "category": "approval-flow",
+      "passed": true,
+      "notes": ""
+    }
+  ]
+}

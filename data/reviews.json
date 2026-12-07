@@ -1,0 +1,402 @@
+[
+  {
+    "id": "REV-001",
+    "text": "Our server greeted us warmly and brought the menus promptly."
+  },
+  {
+    "id": "REV-002",
+    "text": "The staff were friendly and checked on our table at the right moments."
+  },
+  {
+    "id": "REV-003",
+    "text": "Service was quick, and our order arrived while it was still hot."
+  },
+  {
+    "id": "REV-004",
+    "text": "The host handled check-in efficiently and made us feel welcome."
+  },
+  {
+    "id": "REV-005",
+    "text": "Our server was attentive and answered our questions clearly."
+  },
+  {
+    "id": "REV-006",
+    "text": "The team worked quickly even during a busy dinner service."
+  },
+  {
+    "id": "REV-007",
+    "text": "We were seated promptly and the staff kept things moving smoothly."
+  },
+  {
+    "id": "REV-008",
+    "text": "The order came fast, and the staff were helpful throughout."
+  },
+  {
+    "id": "REV-009",
+    "text": "We waited almost an hour before anyone took our order."
+  },
+  {
+    "id": "REV-010",
+    "text": "Service was slow and our server forgot the drinks twice."
+  },
+  {
+    "id": "REV-011",
+    "text": "Check-in took a long time and the staff seemed overwhelmed."
+  },
+  {
+    "id": "REV-012",
+    "text": "Our meal arrived late after several reminders to the server."
+  },
+  {
+    "id": "REV-013",
+    "text": "The staff were inattentive and we waited a long time for the bill."
+  },
+  {
+    "id": "REV-014",
+    "text": "A long queue formed, and nobody explained the delay."
+  },
+  {
+    "id": "REV-015",
+    "text": "The order was delayed and the service felt disorganized."
+  },
+  {
+    "id": "REV-016",
+    "text": "We waited ages for a table although several were empty."
+  },
+  {
+    "id": "REV-017",
+    "text": "The staff took our order and brought it to the table."
+  },
+  {
+    "id": "REV-018",
+    "text": "We checked in, received a key, and went to our room."
+  },
+  {
+    "id": "REV-019",
+    "text": "Our server came by once during the meal."
+  },
+  {
+    "id": "REV-020",
+    "text": "The front desk gave us directions to the elevator."
+  },
+  {
+    "id": "REV-021",
+    "text": "The pasta was fresh, flavorful, and cooked perfectly."
+  },
+  {
+    "id": "REV-022",
+    "text": "Our room was comfortable, with a lovely bed and a spacious shower."
+  },
+  {
+    "id": "REV-023",
+    "text": "Breakfast was tasty, especially the warm bread and fresh fruit."
+  },
+  {
+    "id": "REV-024",
+    "text": "The meal was excellent and the portions were generous."
+  },
+  {
+    "id": "REV-025",
+    "text": "The mattress was comfortable and we slept well in the room."
+  },
+  {
+    "id": "REV-026",
+    "text": "The coffee was great and our dishes arrived at a good temperature."
+  },
+  {
+    "id": "REV-027",
+    "text": "The room felt bright, and the shower had plenty of hot water."
+  },
+  {
+    "id": "REV-028",
+    "text": "Every dish tasted fresh and the menu had several appealing choices."
+  },
+  {
+    "id": "REV-029",
+    "text": "The soup was cold and the main dish was bland."
+  },
+  {
+    "id": "REV-030",
+    "text": "Our room felt uncomfortable and the mattress was very hard."
+  },
+  {
+    "id": "REV-031",
+    "text": "The chicken was dry, and the meal quality was poor."
+  },
+  {
+    "id": "REV-032",
+    "text": "The shower water was cold and the room smelled musty."
+  },
+  {
+    "id": "REV-033",
+    "text": "Breakfast coffee was awful and the food arrived lukewarm."
+  },
+  {
+    "id": "REV-034",
+    "text": "The bed was uncomfortable and the room felt cramped."
+  },
+  {
+    "id": "REV-035",
+    "text": "My dish was overcooked and tasted bad."
+  },
+  {
+    "id": "REV-036",
+    "text": "The room was stuffy and the bedding felt uncomfortable."
+  },
+  {
+    "id": "REV-037",
+    "text": "The room had a bed, a desk, and a small window."
+  },
+  {
+    "id": "REV-038",
+    "text": "The menu listed soup, salad, and a fish dish."
+  },
+  {
+    "id": "REV-039",
+    "text": "Breakfast included coffee and a choice of two dishes."
+  },
+  {
+    "id": "REV-040",
+    "text": "The room had a shower beside the sink."
+  },
+  {
+    "id": "REV-041",
+    "text": "The price felt reasonable for the generous portion and overall value."
+  },
+  {
+    "id": "REV-042",
+    "text": "Dinner was good value, and the bill matched the menu prices."
+  },
+  {
+    "id": "REV-043",
+    "text": "The room cost was fair for the location and what was included."
+  },
+  {
+    "id": "REV-044",
+    "text": "Prices were reasonable, and the meal was worth the cost."
+  },
+  {
+    "id": "REV-045",
+    "text": "The set menu offered great value for a filling dinner."
+  },
+  {
+    "id": "REV-046",
+    "text": "The final bill was clear, and the price seemed fair."
+  },
+  {
+    "id": "REV-047",
+    "text": "Our stay was worth the price, with no unexpected charges."
+  },
+  {
+    "id": "REV-048",
+    "text": "The lunch special was inexpensive and good value."
+  },
+  {
+    "id": "REV-049",
+    "text": "The meal was expensive for such a small portion."
+  },
+  {
+    "id": "REV-050",
+    "text": "The room price felt overpriced for the basic amenities."
+  },
+  {
+    "id": "REV-051",
+    "text": "An extra charge appeared on the bill and made the visit costly."
+  },
+  {
+    "id": "REV-052",
+    "text": "The menu prices were high, and dinner did not feel worth it."
+  },
+  {
+    "id": "REV-053",
+    "text": "The parking fee made an already expensive stay less appealing."
+  },
+  {
+    "id": "REV-054",
+    "text": "The cost was steep for the quality and portion size."
+  },
+  {
+    "id": "REV-055",
+    "text": "We found the drinks overpriced compared with the food."
+  },
+  {
+    "id": "REV-056",
+    "text": "The bill was higher than expected because of an added fee."
+  },
+  {
+    "id": "REV-057",
+    "text": "The menu displayed prices beside each dish."
+  },
+  {
+    "id": "REV-058",
+    "text": "I paid the listed cost for lunch."
+  },
+  {
+    "id": "REV-059",
+    "text": "The bill included the room rate and a meal charge."
+  },
+  {
+    "id": "REV-060",
+    "text": "Prices were printed on the menu at the entrance."
+  },
+  {
+    "id": "REV-061",
+    "text": "The room was spotless, and the bathroom looked freshly cleaned."
+  },
+  {
+    "id": "REV-062",
+    "text": "Our table was clean, with no crumbs or marks."
+  },
+  {
+    "id": "REV-063",
+    "text": "The linen was fresh and the bathroom was tidy."
+  },
+  {
+    "id": "REV-064",
+    "text": "The dining area looked clean from the moment we arrived."
+  },
+  {
+    "id": "REV-065",
+    "text": "The room was tidy, and even the corners were dust-free."
+  },
+  {
+    "id": "REV-066",
+    "text": "The shower and sink were spotless and smelled fresh."
+  },
+  {
+    "id": "REV-067",
+    "text": "Clean towels and crisp linen made the room feel cared for."
+  },
+  {
+    "id": "REV-068",
+    "text": "The tables were wiped down and the floor looked clean."
+  },
+  {
+    "id": "REV-069",
+    "text": "Dust covered the shelf, and there was a stain on the linen."
+  },
+  {
+    "id": "REV-070",
+    "text": "The bathroom was dirty, with grime around the shower."
+  },
+  {
+    "id": "REV-071",
+    "text": "Our table felt sticky and had crumbs left from the previous meal."
+  },
+  {
+    "id": "REV-072",
+    "text": "There was a bad smell in the room and visible dust everywhere."
+  },
+  {
+    "id": "REV-073",
+    "text": "The towels were stained, and the sink did not look clean."
+  },
+  {
+    "id": "REV-074",
+    "text": "We found crumbs on the floor and a dirty mark on the wall."
+  },
+  {
+    "id": "REV-075",
+    "text": "The bathroom had an unpleasant smell and a sticky counter."
+  },
+  {
+    "id": "REV-076",
+    "text": "The table was dirty when we sat down, despite asking for it to be wiped."
+  },
+  {
+    "id": "REV-077",
+    "text": "The bathroom had a sink, a mirror, and a towel rail."
+  },
+  {
+    "id": "REV-078",
+    "text": "Fresh linen was placed on the bed, and the room was tidy."
+  },
+  {
+    "id": "REV-079",
+    "text": "The room's bin was clean, and the desk was tidy."
+  },
+  {
+    "id": "REV-080",
+    "text": "The dining room floors and tables were clean and tidy."
+  },
+  {
+    "id": "REV-081",
+    "text": "The atmosphere was peaceful, with soft music and a quiet dining room."
+  },
+  {
+    "id": "REV-082",
+    "text": "Our room was quiet at night, and the ambiance felt relaxing."
+  },
+  {
+    "id": "REV-083",
+    "text": "Gentle music and warm lighting created a lovely atmosphere."
+  },
+  {
+    "id": "REV-084",
+    "text": "The dining room was calm and quiet, and conversation was easy to hear."
+  },
+  {
+    "id": "REV-085",
+    "text": "We enjoyed the peaceful setting and soft background music."
+  },
+  {
+    "id": "REV-086",
+    "text": "The bar had a lively but comfortable ambiance."
+  },
+  {
+    "id": "REV-087",
+    "text": "The room was quiet, away from the busy street."
+  },
+  {
+    "id": "REV-088",
+    "text": "A relaxed atmosphere made dinner feel special."
+  },
+  {
+    "id": "REV-089",
+    "text": "Loud music made conversation difficult throughout dinner."
+  },
+  {
+    "id": "REV-090",
+    "text": "Traffic noise kept us awake, and the room was very noisy."
+  },
+  {
+    "id": "REV-091",
+    "text": "The bar crowd was loud and the atmosphere felt chaotic."
+  },
+  {
+    "id": "REV-092",
+    "text": "Music was too loud for a peaceful meal."
+  },
+  {
+    "id": "REV-093",
+    "text": "Our room faced a noisy street and the sounds carried all night."
+  },
+  {
+    "id": "REV-094",
+    "text": "The restaurant was crowded and painfully loud."
+  },
+  {
+    "id": "REV-095",
+    "text": "A nearby party made the room noisy until late."
+  },
+  {
+    "id": "REV-096",
+    "text": "The loud atmosphere made it hard to enjoy our conversation."
+  },
+  {
+    "id": "REV-097",
+    "text": "Soft music played in the dining room during our visit."
+  },
+  {
+    "id": "REV-098",
+    "text": "Our room was quiet at night, overlooking the street."
+  },
+  {
+    "id": "REV-099",
+    "text": "There was a bar beside the dining area."
+  },
+  {
+    "id": "REV-100",
+    "text": "The restaurant had music and a separate lounge."
+  }
+]
