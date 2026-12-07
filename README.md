@@ -27,6 +27,8 @@ Open **http://127.0.0.1:8765/**. The page reads the review dataset, evaluation r
 
 Render and Railway can start the app with the included `Procfile` (`python demo_ui.py`). The server reads the platform-provided `PORT`, binds to `0.0.0.0`, and creates missing approval/evaluation output files on startup. The project uses only the Python standard library; `requirements.txt` is intentionally empty of packages.
 
+Vercel can use the WSGI entrypoint at `api/index.py` and the included `vercel.json` rewrite. Vercel approval/evaluation writes use `/tmp/review-summariser`; this storage is temporary and may not persist between serverless instances or deployments.
+
 Optional LLM drafts use an API key from the environment: `OPENAI_API_KEY`, `GEMINI_API_KEY`, or `ANTHROPIC_API_KEY`. Optionally set `REVIEW_LLM_PROVIDER` to `openai`, `gemini`, or `anthropic`, and the corresponding provider model variable (`OPENAI_MODEL`, `GEMINI_MODEL`, or `ANTHROPIC_MODEL`). Without a key, or if an LLM draft fails grounding checks, the tool uses the deterministic mock draft. Never put keys in project files.
 
 For example, set a key only in the current PowerShell session with `$env:OPENAI_API_KEY = "<your-key>"`, then run `py app.py`.
