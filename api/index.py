@@ -11,7 +11,7 @@ import tempfile
 from http import HTTPStatus
 from pathlib import Path
 from typing import Any
-from urllib.parse import parse_qs
+from urllib.parse import parse_qs, urlencode
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE_DIR))
@@ -166,8 +166,15 @@ def _normalize_path(environ: dict[str, Any]) -> str:
 
 def _dispatch(environ: dict[str, Any], start_response: Any) -> list[bytes]:
     method = environ.get("REQUEST_METHOD", "GET").upper()
-    path = _normalize_path(environ)
     query = environ.get("QUERY_STRING", "")
+    query_params = parse_qs(query, keep_blank_values=True)
+    routed_path = query_params.pop("route", [None])[0]
+    path = (
+        _normalize_path({"PATH_INFO": routed_path})
+        if routed_path is not None
+        else _normalize_path(environ)
+    )
+    query = urlencode(query_params, doseq=True)
 
     if method == "GET":
         if path in {"/", "/index.html"}:
