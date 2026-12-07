@@ -13,8 +13,8 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qs
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+BASE_DIR = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(BASE_DIR))
 
 import demo_ui as demo
 
@@ -22,7 +22,7 @@ _VERCEL_RUNTIME = os.environ.get("VERCEL") == "1"
 if _VERCEL_RUNTIME:
     _OUTPUT_DIR = Path("/tmp/review-summariser")
 else:
-    _OUTPUT_DIR = ROOT / "outputs"
+    _OUTPUT_DIR = BASE_DIR / "outputs"
 _OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 demo.APPROVED_PATH = _OUTPUT_DIR / "approved_responses.json"
@@ -39,7 +39,7 @@ _DEFAULT_OUTPUTS = {
 }
 for _path, _default in _DEFAULT_OUTPUTS.items():
     if not _path.exists():
-        _bundled_path = ROOT / "outputs" / _path.name
+        _bundled_path = BASE_DIR / "outputs" / _path.name
         if _VERCEL_RUNTIME and _bundled_path.is_file():
             shutil.copyfile(_bundled_path, _path)
         else:
@@ -104,8 +104,8 @@ def _filtered_reviews(query: str) -> dict[str, Any]:
 def _run_evaluation() -> dict[str, Any]:
     if not _VERCEL_RUNTIME:
         result = subprocess.run(
-            [sys.executable, str(ROOT / "eval" / "run_eval.py")],
-            cwd=ROOT,
+            [sys.executable, str(BASE_DIR / "eval" / "run_eval.py")],
+            cwd=BASE_DIR,
             capture_output=True,
             text=True,
             timeout=90,
@@ -118,9 +118,9 @@ def _run_evaluation() -> dict[str, Any]:
     with tempfile.TemporaryDirectory(prefix="review-summariser-eval-", dir="/tmp") as temporary:
         work = Path(temporary)
         for name in ("app.py",):
-            shutil.copy2(ROOT / name, work / name)
+            shutil.copy2(BASE_DIR / name, work / name)
         for name in ("src", "data", "eval"):
-            shutil.copytree(ROOT / name, work / name)
+            shutil.copytree(BASE_DIR / name, work / name)
         result = subprocess.run(
             [sys.executable, str(work / "eval" / "run_eval.py")],
             cwd=work,
@@ -140,9 +140,33 @@ def _run_evaluation() -> dict[str, Any]:
     return demo._evaluation()
 
 
+def _normalize_path(environ: dict[str, Any]) -> str:
+    path_info = environ.get("PATH_INFO") or ""
+    script_name = (environ.get("SCRIPT_NAME") or "").rstrip("/")
+    if script_name.startswith(("/api/index", "/api")):
+        if path_info == script_name or path_info.startswith(f"{script_name}/"):
+            path = path_info
+        else:
+            path = f"{script_name}/{path_info.lstrip('/')}" if path_info else script_name
+    else:
+        path = path_info or script_name or "/"
+
+    if not path.startswith("/"):
+        path = f"/{path}"
+    for prefix in ("/api/index.py", "/api/index"):
+        if path == prefix or path.startswith(f"{prefix}/"):
+            path = path[len(prefix):] or "/"
+            break
+    if path in {"", "/", "/index", "/api"}:
+        return "/"
+    if path in {"/data", "/decision", "/analyze", "/run-eval", "/filter", "/reset"}:
+        path = f"/api{path}"
+    return path.rstrip("/") or "/"
+
+
 def _dispatch(environ: dict[str, Any], start_response: Any) -> list[bytes]:
     method = environ.get("REQUEST_METHOD", "GET").upper()
-    path = environ.get("PATH_INFO", "/")
+    path = _normalize_path(environ)
     query = environ.get("QUERY_STRING", "")
 
     if method == "GET":
